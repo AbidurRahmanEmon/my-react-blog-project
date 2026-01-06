@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  /* Optional custom colors if needed */
+}
+
+/* to force a light background */
+body {
+  background: white;
+  color: black;
+}
